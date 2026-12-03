@@ -2,7 +2,7 @@
 
 Browser extension for chess.com that hides your opponent's name and rating during live games so you can just play. Works on Firefox and Chrome.
 
-Unofficial, not affiliated with Chess.com.
+Unofficial, I am not affiliated with Chess.com.
 
 What it does:
 
@@ -16,9 +16,11 @@ It doesn't send any data anywhere, it only runs on chess.com.
 
 Install:
 
-Firefox - get it from the releases page, or load the firefox folder through about:debugging (Load Temporary Add-on, pick manifest.json). Temporary ones get removed when Firefox restarts.
+Firefox - download the firefox zip from the releases page, paste about:debugging#/runtime/this-firefox into the address bar, click Load Temporary Add-on and pick the zip. Temporary ones get removed when Firefox restarts.
 
-Chrome - download the chrome folder, go to chrome://extensions, turn on Developer mode, click Load unpacked and pick the folder.
+Chrome - download the chrome zip from the releases page and unzip it. Paste chrome://extensions into the address bar, turn on Developer mode (top right), click Load unpacked and pick the unzipped folder.
+
+(Those links have to be copy pasted, browsers won't open them from a link.)
 
 Only works with chess.com set to English right now.
 
