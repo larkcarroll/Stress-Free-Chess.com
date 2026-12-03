@@ -1,0 +1,63 @@
+{
+  "manifest_version": 2,
+  "name": "Stress-Free Chess.com",
+  "short_name": "Stress-Free Chess",
+  "version": "1.0.0",
+  "description": "Stress-free Chess.com: CS:GO bot names for live opponents and optional hidden ratings. Unofficial, not affiliated with Chess.com.",
+  "author": "Lark Carroll",
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "commands": {
+    "toggle-hide": {
+      "suggested_key": {
+        "default": "Alt+Shift+O"
+      },
+      "description": "Turn bot names on/off"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.chess.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "stress-free-chess@larkcarroll",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "browser_action": {
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png"
+    },
+    "default_title": "Stress-Free Chess.com",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  }
+}

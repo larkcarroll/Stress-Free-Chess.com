@@ -1,0 +1,36 @@
+html.sfc-pending
+  :is(.board-layout-player, .player-component):not(.sfc-mine)
+  :is([class*="username"], [class*="rating"], [class*="avatar"], img[alt^="Avatar of"]) {
+  visibility: hidden !important;
+}
+
+html.sfc-hide .sfc-avatar-slot:not(.sfc-mine *) {
+  background:
+    url("https://www.chess.com/bundles/web/images/user-image.007dad08.svg") center / cover no-repeat,
+    #7a7775 !important;
+  object-position: -9999px 0 !important;
+}
+html.sfc-hide .sfc-avatar-slot:not(.sfc-mine *) > * {
+  visibility: hidden !important;
+}
+
+html.sfc-hide
+  :is(.board-layout-player, .player-component):not(.sfc-mine)
+  :is(.sfc-name-slot, .sfc-rating-slot, .sfc-avatar-slot, a[href*="/member/"]),
+html.sfc-hide .sfc-avatar-slot:not(.sfc-mine *) {
+  pointer-events: none !important;
+}
+
+html.sfc-chartpage
+  :is([class*="chart" i], [class*="-graph"], [class*="graph-"], [class*="sparkline"])
+  :is(svg, canvas),
+html.sfc-chartpage
+  :is(svg, canvas):is([class*="chart" i], [class*="-graph"], [class*="graph-"], [class*="highcharts"]),
+html.sfc-chartpage :is(.highcharts-container, .highcharts-tooltip, [class*="chart-tooltip"]),
+html.sfc-chartpage .sfc-graph {
+  visibility: hidden !important;
+}
+
+html.sfc-chartpage .sfc-section {
+  display: none !important;
+}
